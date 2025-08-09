@@ -1,8 +1,8 @@
 {
-  "botName": "GoatWpBot",
+  "botName": "Zeno",
   "prefix": ".",
   "skipSync": true,
-  "admins": ["8801000000000@s.whatsapp.net"],
+  "admins": ["+977976799427"],
   "dashboard": {
     "enabled": true,
     "port": 3000,
@@ -13,12 +13,12 @@
     "otpExpiry": 300000,
     "maxOtpAttempts": 3,
     "blockDuration": 900000,
-    "adminNumbers": []
+    "adminNumbers": ["9767966426"]
   },
   "database": {
     "type": "json",
     "mongodb": {
-      "uri": "mongodb://localhost:27017/whatsapp_bot"
+      "uri": "mongodb+srv://zenopubg:<db_password>@erick.afyort1.mongodb.net/"
     },
     "mysql": {
       "host": "localhost",
